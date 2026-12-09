@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Restaurant Ordering and Billing Management System</title>
+  <style>
+    body{font-family:Arial,sans-serif;max-width:900px;margin:40px auto;padding:0 18px;line-height:1.6;color:#222}
+    header{background:#173f5f;color:white;padding:28px;border-radius:12px}
+    h1{margin-top:0} section{margin:26px 0} code{background:#f1f3f5;padding:3px 6px;border-radius:4px}
+    .tag{display:inline-block;background:#e8f1f8;padding:5px 10px;border-radius:20px;margin:4px}
+  </style>
+</head>
+<body>
+<header>
+  <h1>Restaurant Ordering and Billing Management System</h1>
+  <p>C Programming Mini Project – Project 9</p>
+  <span class="tag">Arrays</span><span class="tag">Functions</span>
+  <span class="tag">Pointers</span><span class="tag">Structures & Union</span>
+  <span class="tag">File Handling</span>
+</header>
+<section>
+  <h2>Problem Statement</h2>
+  <p>Develop a restaurant management application to display menus, accept customer orders,
+  manage food quantities, calculate bills, apply discounts and generate daily sales reports.</p>
+</section>
+<section>
+  <h2>Project Features</h2>
+  <ul>
+    <li>Display the food menu and add food items.</li>
+    <li>Register customer details and place orders.</li>
+    <li>Calculate subtotal, eligible discount, tax and final bill.</li>
+    <li>Record cash, card or UPI payment information.</li>
+    <li>Save order and billing records and generate a sales report.</li>
+  </ul>
+</section>
+<section>
+  <h2>Team Modules</h2>
+  <ol>
+    <li>Member 1 – Menu Management (<code>menu.c</code>)</li>
+    <li>Member 2 – Customer and Ordering (<code>order.c</code>)</li>
+    <li>Member 3 – Billing and Payment (<code>billing.c</code>)</li>
+    <li>Member 4 – Reports and File Handling (<code>reports.c</code>)</li>
+  </ol>
+</section>
+<section>
+  <h2>How to Compile</h2>
+  <p>Download the C source files and run:</p>
+  <pre><code>gcc -std=c11 -Wall -Wextra main.c menu.c order.c billing.c reports.c -o restaurant
+./restaurant</code></pre>
+  <p>This is an educational console-based project.</p>
+</section>
+</body>
+</html>

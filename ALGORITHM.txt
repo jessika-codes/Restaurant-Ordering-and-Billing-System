@@ -1,0 +1,29 @@
+ALGORITHM: RESTAURANT ORDERING AND BILLING MANAGEMENT SYSTEM
+
+1. Start.
+2. Initialize the food menu.
+3. Display the main menu:
+   1 - Display menu
+   2 - Add food item
+   3 - Place order
+   4 - Generate sales report
+   5 - Exit
+4. Read the user's choice.
+5. If choice is 1, display food IDs, names, prices and availability.
+6. If choice is 2, read a new food name and price, add it to the array and save menu.txt.
+7. If choice is 3:
+   a. Read customer name and phone number.
+   b. Display the food menu.
+   c. Read food IDs and quantities until ID 0 is entered.
+   d. Calculate subtotal.
+   e. Apply 10% discount when subtotal is Rs. 500 or more.
+   f. Calculate 5% tax on the discounted subtotal.
+   g. Calculate final bill.
+   h. Accept cash, card or UPI payment details.
+   i. Print the bill.
+   j. Save order details in orders.txt and billing details in bills.txt.
+8. If choice is 4, read bills.txt and display order-wise sales and total sales.
+9. If choice is 5, display exit message.
+10. Otherwise, display invalid choice.
+11. Repeat from step 3 until choice 5.
+12. Stop.
